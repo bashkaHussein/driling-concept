@@ -28,7 +28,7 @@ class MyApp extends StatelessWidget {
 
 
 class DataProvider extends ChangeNotifier{
-   String data = 'Aniso TBRK';
+   String data = 'Bashka Hussein';
 
     void updateData(String passData) {
       data=passData;
